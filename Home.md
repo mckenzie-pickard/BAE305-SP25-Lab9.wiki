@@ -24,6 +24,34 @@ During the lab, students programmed the PID controller, tuned the gain values (K
 
 # Assembly Procedure
 ### Part 1 - PID Use
+* Open Arduino IDE and install the PID_v2 Library under Tools>ManageLibraries. Search up PID_v@ and it should be by Brett Beauregard
+* Open the robot sketch previously used in Lab 8.
+* Include the library (#include <PID_V2.h>
+* Define the setpoint, measurement, output, Kp, Ki, and Kd variables as type double. The Kp, Ki, setpoint, and Kd values can be set to arbitrary values for now: 
+~~~~
+double measurement;
+double output;
+double setpoint = 15;
+double Kp = 5;
+double Ki = 10;
+double Kd = 1;
+~~~~
+* Before the setup function, create the PID instance: PID myPID(&measurement, &output, &setpoint, Kp, Ki, Kd, DIRECT); The & symbol means that these variables are pointers. 
+* In the setup function, initialize the PID: 
+~~~~
+myPID.SetTunings(Kp,Ki,Kd);
+myPID.SetMode(AUTOMATIC);
+~~~~
+* In the loop function, obtain the distance and then run the PID: myPID. Compute(); The line will compute the output of the PID according to the tuning and inputs and write the output to its pointer. You can set the measurement value equal to the distance in the loop function before running the PID. 
+* Write the setpoint, measurement, and output values to the serial port to verify the operation:
+~~~~
+  Serial.print(setpoint);
+  Serial.print(" ");
+  Serial.print(measurement);
+  Serial.print(" ");
+  Serial.println(output);
+~~~~
+*At this point, instead of the code reading the distance from the robot sensor, you should be seeing the setpoint, measurement, and output values running through the output section instead. 
 
 ### Part 2 - Keep Your Distance
 

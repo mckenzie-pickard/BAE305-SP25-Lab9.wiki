@@ -24,7 +24,7 @@ During the lab, students programmed the PID controller, tuned the gain values (K
 
 # Assembly Procedure
 ### Part 1 - PID Use
-* Open Arduino IDE and install the PID_v2 Library under Tools>ManageLibraries. Search up PID_v@ and it should be by Brett Beauregard
+* Open Arduino IDE and install the PID_v2 Library under Tools>ManageLibraries. Search up PID_v2 created by Brett Beauregard.
 * Open the robot sketch previously used in Lab 8. Make sure the robot is the same as the **Figure 1**.
 * Include the library (#include <PID_V2.h>
 * Define the setpoint, measurement, output, Kp, Ki, and Kd variables as type double. The Kp, Ki, setpoint, and Kd values can be set to arbitrary values for now: 
@@ -80,9 +80,20 @@ int speed = (map(output, 0, 255, -255, 255));
 
 # Discussion
 After much tuning of the Proportional, Integral, and Derivative (PID) gains, we arrived at the following parameters which we would recommend to use:
-P = 
-I = 
-D = 
+
+P = 5
+
+I = 10
+
+D = 1
+As set in this portion of the "JarrosRoboCodeFifiVersion_copy_20250402163415.in" code:
+````
+double Kp = 5;                //The gain for the Proportional part of the PID
+double Ki = 10;               //The gain for the Integral part of the PID
+double Kd = 1;                //The gain for the Derivative part of the PID
+````
+This created a smooth and responsive robot.
+
 # Conclusion
 
 In this lab, we were tasked with implementing and tuning a PID feedback controller, which is an extremely useful ability in control systems and robotics. We used an unltrasonic sensory in conjunction with an Arduino microcontroller to create a robotic car capable of measuring and responding to real-time distance measurements. As the robot took data via the ultrasonic sensor, the Arduino microcontroller would relay this information through the PID controller to alter the motor direction and speed to maintain a predetermined distance from any object. By careful tuning of the proportional, intergral, and derivative gains, we observed how each parameter influences the responsivenss, stability, and accuracy of the system.

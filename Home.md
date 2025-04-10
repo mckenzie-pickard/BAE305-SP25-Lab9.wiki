@@ -75,6 +75,9 @@ int speed = (map(output, 0, 255, -255, 255));
 
 <img src="https://github.com/user-attachments/assets/fac43cb7-f46f-45b1-a4e9-e047c8d9f339" width="700" height="500">
 
+**Full Code from Part 1 and Part 2**
+* It is in the repository.
+
 # Discussion
 
 # Conclusion

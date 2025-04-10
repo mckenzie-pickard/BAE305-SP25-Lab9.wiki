@@ -25,7 +25,7 @@ During the lab, students programmed the PID controller, tuned the gain values (K
 # Assembly Procedure
 ### Part 1 - PID Use
 * Open Arduino IDE and install the PID_v2 Library under Tools>ManageLibraries. Search up PID_v@ and it should be by Brett Beauregard
-* Open the robot sketch previously used in Lab 8.
+* Open the robot sketch previously used in Lab 8. Make sure the robot is the same as the **Figure 1**.
 * Include the library (#include <PID_V2.h>
 * Define the setpoint, measurement, output, Kp, Ki, and Kd variables as type double. The Kp, Ki, setpoint, and Kd values can be set to arbitrary values for now: 
 ~~~~
@@ -70,6 +70,10 @@ int speed = (map(output, 0, 255, -255, 255));
 * In part 2, if you are having trouble with trying to write the code, try an if, else if, else statement as a basis. 
 
 # Results
+
+**Figure 1: Robot Wiring Schematic**
+
+<img src="https://github.com/user-attachments/assets/fac43cb7-f46f-45b1-a4e9-e047c8d9f339" width="700" height="500">
 
 # Discussion
 

@@ -54,8 +54,20 @@ myPID.SetMode(AUTOMATIC);
 *At this point, instead of the code reading the distance from the robot sensor, you should be seeing the setpoint, measurement, and output values running through the output section instead. 
 
 ### Part 2 - Keep Your Distance
+* Write a function that indicates the robot to move back or forward depending on the measured distance. 
+* The PID library returns an output value ranging from 0 to 255. Create a function that uses this output to control the robot's movement—determining both the direction (forward or backward) and the speed (fast or slow).
+* Use the map function and assign the speed of the motors a value between -255 to 255. 
+~~~~
+// (map(variable, minValue, maxValue,newminValue, newmaxValue))
+
+int speed = (map(output, 0, 255, -255, 255));
+~~~~
+* Edit your system by modifying Kp, Ki, and Kd. 
+
 
 ## Test Procedures
+* Part 1 should still be able to detect if the robot sensor is within 10 cm or not while measuring the values for setpoint, measurement, and output. 
+* In part 2, if you are having trouble with trying to write the code, try an if, else if, else statement as a basis. 
 
 # Results
 

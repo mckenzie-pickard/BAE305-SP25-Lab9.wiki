@@ -79,6 +79,12 @@ int speed = (map(output, 0, 255, -255, 255));
 * It is in the repository labeled "JarrosRoboCodeFifiVersion_copy_20250402163415.ino"
 
 # Discussion
-
+After much tuning of the Proportional, Integral, and Derivative (PID) gains, we arrived at the following parameters which we would recommend to use:
+P = 
+I = 
+D = 
 # Conclusion
 
+In this lab, we were tasked with implementing and tuning a PID feedback controller, which is an extremely useful ability in control systems and robotics. We used an unltrasonic sensory in conjunction with an Arduino microcontroller to create a robotic car capable of measuring and responding to real-time distance measurements. As the robot took data via the ultrasonic sensor, the Arduino microcontroller would relay this information through the PID controller to alter the motor direction and speed to maintain a predetermined distance from any object. By careful tuning of the proportional, intergral, and derivative gains, we observed how each parameter influences the responsivenss, stability, and accuracy of the system.
+
+A key takeaway from this lab was the importance of feedback in autonomous systems. The PID controller enabled our robotic car to correct its position in real-time. This clearly demonstrates how system control algorithms can turn input data from external sensors into intelligent motion. Furthermore, we gained practical experience by applying the theoretical concepts into a useful and common application: distance control. This lab served as a base excercise in designing reliable and responsive control systems for real-world applications.
